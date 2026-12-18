@@ -4,9 +4,7 @@ Terraform lessons for deploying real resources on Azure, with video walkthroughs
 
 ## Lessons
 
-- [`01-install-terraform`](Azure/Terraform/01-install-terraform) — Install Terraform on Linux.
-- `02-authenticate-azure` — Authenticate Terraform to Azure.
-- [`03-create-resource-group`](Azure/Terraform/03-create-resource-group) — Create a Resource Group.
-- [`04-create-linux-vm`](Azure/Terraform/04-create-linux-vm) — Create a Linux VM.
-- `05-store-remote-state` — Store Remote State.
-- [`06-deploy-vmseries-firewall`](Azure/Terraform/06-deploy-vmseries-firewall) — Deploy a Standalone VM-Series Firewall.
+- [`00-setup`](Azure/Terraform/00-setup) — Install Terraform on Linux, Authenticate Terraform to Azure.
+- [`lab-1-create-a-resource-group`](Azure/Terraform/lab-1-create-a-resource-group) — Create a Resource Group.
+- [`lab-2-create-a-linux-vm`](Azure/Terraform/lab-2-create-a-linux-vm) — Create a Linux VM.
+- [`lab-3-deploy-vm-series-firewall`](Azure/Terraform/lab-3-deploy-vm-series-firewall) — Deploy a Standalone VM-Series Firewall.
