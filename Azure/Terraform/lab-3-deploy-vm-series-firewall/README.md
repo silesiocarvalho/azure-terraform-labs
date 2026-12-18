@@ -1,4 +1,4 @@
-# Deploy a Standalone VM-Series Firewall
+# Deploy a Standalone Palo Alto VM-Series Firewall
 
 Palo Alto's `vmseries` Terraform module deploys their commercial NGFW appliance on Azure. Two things matter before touching any of this for real:
 
